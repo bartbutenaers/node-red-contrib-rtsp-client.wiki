@@ -1,1 +1,1 @@
-Welcome to the node-red-contrib-rtsp-client wiki!
+1. [Build a custom stream-restart mechanism](https://github.com/bartbutenaers/node-red-contrib-rtsp-client/wiki/Custom-restart-mechanism)
