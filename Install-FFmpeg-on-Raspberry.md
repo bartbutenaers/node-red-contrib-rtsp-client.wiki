@@ -6,7 +6,9 @@ sudo apt install -y ffmpeg
 However in this case FFmpeg will be downloaded from the [Debian repository](https://wiki.debian.org/DebianRepository), and that will be an older version of FFmpeg.  
 
 However on my Raspberry Pi 4 that older FFmpeg version was not sufficient, because the RTSP node failed due to this error:
-`Option not found`
+```
+Option not found
+```
 The problem appeared to be the *"stats_period"*, which is an FFmpeg command argument which the RTSP node needs.  But the older FFmpeg version did not support this feature yet.
 
 Therefore I decided to install my own FFmpeg from scratch, because then I could download the latest version.  I have hesitated a bit before I get started, because I had a lot of build problems in the past in similar situations...
